@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>אזור הלהקה — זמן פציעות</title>
+  <link rel="icon" href="/img/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav__brand" href="/">
+      <img src="/img/logo.png" alt="לוגו" />
+      <span>זמן פציעות</span>
+    </a>
+    <div class="nav__links">
+      <a href="/">בית</a>
+      <a href="#" id="logoutBtn">התנתקות</a>
+    </div>
+  </nav>
+
+  <header class="hero" style="padding:3rem 1.5rem 1.5rem">
+    <h1 style="font-size:clamp(2rem,6vw,3.2rem)">אזור הלהקה</h1>
+    <p>לוח הופעות, חזרות ואירועים — לחברי הלהקה בלבד</p>
+  </header>
+
+  <main class="container">
+    <section id="shows" style="padding-top:1rem">
+      <div class="schedule-head">
+        <h2 class="section-title" style="margin:0">לוח קרוב</h2>
+        <button class="btn" id="toggleAdd">➕ הוספת אירוע</button>
+      </div>
+
+      <!-- טופס הוספה -->
+      <form class="add-form" id="addForm">
+        <div class="grid">
+          <div><label>תאריך</label><input type="date" id="f_date" required /></div>
+          <div><label>שעה</label><input type="time" id="f_time" /></div>
+          <div><label>כותרת</label><input type="text" id="f_title" placeholder="הופעה / חזרה…" required /></div>
+          <div><label>מיקום</label><input type="text" id="f_location" placeholder="עיר / מקום" /></div>
+          <div>
+            <label>סוג</label>
+            <select id="f_type">
+              <option>הופעה</option>
+              <option>חזרה</option>
+              <option>פסטיבל</option>
+              <option>אולפן</option>
+              <option>אחר</option>
+            </select>
+          </div>
+          <textarea id="f_notes" placeholder="הערות (סאונדצ'ק, ציוד, לוגיסטיקה…)"></textarea>
+        </div>
+        <div class="actions">
+          <button class="btn" type="submit">שמירה</button>
+          <button class="btn btn--ghost" type="button" id="cancelAdd">ביטול</button>
+        </div>
+      </form>
+
+      <div class="schedule-list" id="scheduleList">
+        <p style="color:var(--cream-dim)">טוען לוח…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 זמן פציעות · אזור פנימי</p>
+  </footer>
+
+  <script src="/js/band.js"></script>
+</body>
+</html>

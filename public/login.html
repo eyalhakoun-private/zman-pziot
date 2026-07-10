@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>כניסת חברי הלהקה — זמן פציעות</title>
+  <link rel="icon" href="/img/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav__brand" href="/">
+      <img src="/img/logo.png" alt="לוגו" />
+      <span>זמן פציעות</span>
+    </a>
+    <div class="nav__links"><a href="/">← חזרה לבית</a></div>
+  </nav>
+
+  <div class="login-wrap">
+    <form class="login-card" id="loginForm">
+      <img src="/img/logo.png" alt="לוגו זמן פציעות" />
+      <h2>אזור חברי הלהקה</h2>
+      <p>הזינו את הסיסמה המשותפת כדי לצפות בלוח ההופעות והחזרות.</p>
+      <div class="error-msg" id="err"></div>
+      <div class="field">
+        <label for="pw">סיסמה</label>
+        <input type="password" id="pw" autocomplete="current-password" autofocus />
+      </div>
+      <button class="btn" type="submit" style="width:100%">כניסה</button>
+    </form>
+  </div>
+
+  <script>
+    const form = document.getElementById("loginForm");
+    const err = document.getElementById("err");
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      err.textContent = "";
+      const password = document.getElementById("pw").value;
+      try {
+        const res = await fetch("/api/login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ password }),
+        });
+        if (res.ok) {
+          window.location.href = "/band.html";
+        } else {
+          const data = await res.json().catch(() => ({}));
+          err.textContent = data.error || "סיסמה שגויה";
+        }
+      } catch {
+        err.textContent = "שגיאת רשת, נסו שוב.";
+      }
+    });
+  </script>
+</body>
+</html>

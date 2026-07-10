@@ -1,0 +1,25 @@
+# הגדרת פריסה ל-Render (Blueprint)
+# מייבאים את זה אוטומטית כשמחברים את הריפו ב-Render.
+services:
+  - type: web
+    name: zman-petziot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true        # Render ייצר מחרוזת סודית אקראית
+      - key: BAND_PASSWORD
+        sync: false                # מזינים ידנית בלוח הבקרה של Render
+      # לשמירת לוח ההופעות בין הפעלות מחדש — הפעילו דיסק קבוע (דורש תוכנית בתשלום)
+      # ואז הסירו את ההערה מהשורות הבאות ומהבלוק disk למטה:
+      # - key: DATA_DIR
+      #   value: /data
+
+    # disk:
+    #   name: zman-data
+    #   mountPath: /data
+    #   sizeGB: 1

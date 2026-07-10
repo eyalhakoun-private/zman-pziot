@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <clipPath id="c"><circle cx="150" cy="150" r="148"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="300" height="300" fill="#0d0d0d"/>
+    <g stroke="#c0322b" fill="none">
+      <circle cx="150" cy="150" r="140" stroke-width="10"/>
+      <circle cx="150" cy="150" r="118" stroke-width="10"/>
+      <circle cx="150" cy="150" r="96"  stroke-width="10"/>
+      <circle cx="150" cy="150" r="74"  stroke-width="9"/>
+      <circle cx="150" cy="150" r="54"  stroke-width="8"/>
+    </g>
+    <circle cx="150" cy="150" r="148" fill="none" stroke="#7d1a16" stroke-width="4"/>
+    <!-- hourglass -->
+    <g stroke="#f2ece0" stroke-width="5" fill="#161616">
+      <path d="M120 120 H180 L152 150 L180 180 H120 L148 150 Z"/>
+      <line x1="112" y1="120" x2="188" y2="120"/>
+      <line x1="112" y1="180" x2="188" y2="180"/>
+    </g>
+    <!-- band name -->
+    <text x="150" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="34" fill="#f2ece0">זמן</text>
+    <text x="150" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="34" fill="#f2ece0">פציעות</text>
+    <text x="150" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#f2ece0">הכל רק עניין של זמן</text>
+  </g>
+</svg>

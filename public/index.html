@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>זמן פציעות — הבית של הלהקה</title>
+  <meta name="description" content="האתר הרשמי של להקת זמן פציעות. חדשות, תמונות, סרטונים, מוזיקה וקישורים לרשתות החברתיות." />
+  <link rel="icon" href="/img/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <!-- ניווט -->
+  <nav class="nav">
+    <a class="nav__brand" href="/">
+      <img src="/img/logo.png" alt="לוגו זמן פציעות" />
+      <span>זמן פציעות</span>
+    </a>
+    <div class="nav__links">
+      <a href="/" class="active">בית</a>
+      <a href="#news">חדשות</a>
+      <a href="#music">מוזיקה</a>
+      <a href="/band.html">אזור הלהקה</a>
+    </div>
+  </nav>
+
+  <!-- כותרת -->
+  <header class="hero">
+    <img class="hero__logo" src="/img/logo.png" alt="לוגו זמן פציעות" />
+    <h1>זמן פציעות</h1>
+    <p>הכל רק עניין של זמן — רוק ישראלי כבד וישר</p>
+    <div style="margin-top:1.5rem; display:flex; gap:0.7rem; justify-content:center; flex-wrap:wrap;">
+      <a class="btn" href="#music">🎧 להאזנה</a>
+      <a class="btn btn--ghost" href="#shows">📅 הופעות קרובות</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- חדשות -->
+    <section id="news">
+      <h2 class="section-title">חדשות ועדכונים</h2>
+      <div class="news-grid" id="newsGrid">
+        <p style="color:var(--cream-dim)">טוען חדשות…</p>
+      </div>
+    </section>
+
+    <!-- תמונות -->
+    <section id="photos">
+      <h2 class="section-title">גלריית תמונות</h2>
+      <div class="gallery">
+        <figure><img src="https://picsum.photos/seed/zp1/400" alt="הופעה" /><figcaption>לייב בבארבי</figcaption></figure>
+        <figure><img src="https://picsum.photos/seed/zp2/400" alt="חזרה" /><figcaption>באולפן</figcaption></figure>
+        <figure><img src="https://picsum.photos/seed/zp3/400" alt="קהל" /><figcaption>הקהל שלנו</figcaption></figure>
+        <figure><img src="https://picsum.photos/seed/zp4/400" alt="גיטרה" /><figcaption>סאונדצ'ק</figcaption></figure>
+        <figure><img src="https://picsum.photos/seed/zp5/400" alt="במה" /><figcaption>על הבמה</figcaption></figure>
+        <figure><img src="https://picsum.photos/seed/zp6/400" alt="מאחורי הקלעים" /><figcaption>מאחורי הקלעים</figcaption></figure>
+      </div>
+      <p style="color:var(--cream-dim); margin-top:0.8rem; font-size:0.9rem;">* תמונות ממלא-מקום — החליפו בקבצים שלכם בתיקיית <code>public/img</code>.</p>
+    </section>
+
+    <!-- וידאו -->
+    <section id="videos">
+      <h2 class="section-title">סרטונים</h2>
+      <div class="video-grid">
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="קליפ רשמי" allowfullscreen></iframe>
+        </div>
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="לייב" allowfullscreen></iframe>
+        </div>
+      </div>
+      <p style="color:var(--cream-dim); margin-top:0.8rem; font-size:0.9rem;">* החליפו את מזהי הסרטונים של יוטיוב בכתובות שלכם.</p>
+    </section>
+
+    <!-- מוזיקה -->
+    <section id="music">
+      <h2 class="section-title">מוזיקה</h2>
+      <div class="music-list">
+        <div class="track">
+          <div class="track__play">▶</div>
+          <div class="track__info"><strong>שם השיר הראשון</strong><small>סינגל · 2026</small></div>
+          <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">Spotify</a>
+        </div>
+        <div class="track">
+          <div class="track__play">▶</div>
+          <div class="track__info"><strong>שם השיר השני</strong><small>מתוך האלבום · 2025</small></div>
+          <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">Apple Music</a>
+        </div>
+        <div class="track">
+          <div class="track__play">▶</div>
+          <div class="track__info"><strong>שם השיר השלישי</strong><small>לייב · 2025</small></div>
+          <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+      <!-- נגן ספוטיפיי להטמעה — החליפו את הכתובת בפלייליסט שלכם -->
+      <div style="margin-top:1.2rem; border-radius:14px; overflow:hidden;">
+        <iframe style="border-radius:12px; width:100%;" height="152"
+          src="https://open.spotify.com/embed/playlist/37i9dQZF1DXcBWIGoYBM5M?utm_source=generator"
+          frameborder="0" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture" loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <!-- רשתות חברתיות -->
+    <section id="social">
+      <h2 class="section-title">עקבו אחרינו</h2>
+      <div class="socials">
+        <a class="social-btn" href="#" target="_blank" rel="noopener">📷 Instagram</a>
+        <a class="social-btn" href="#" target="_blank" rel="noopener">👍 Facebook</a>
+        <a class="social-btn" href="#" target="_blank" rel="noopener">▶ YouTube</a>
+        <a class="social-btn" href="#" target="_blank" rel="noopener">🎵 TikTok</a>
+        <a class="social-btn" href="#" target="_blank" rel="noopener">🎧 Spotify</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="socials">
+      <a class="social-btn" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a class="social-btn" href="#" target="_blank" rel="noopener">Facebook</a>
+      <a class="social-btn" href="#" target="_blank" rel="noopener">YouTube</a>
+    </div>
+    <p>© 2026 זמן פציעות · כל הזכויות שמורות</p>
+    <p style="margin-top:0.3rem; font-size:0.85rem;"><a href="/band.html" style="color:var(--red-bright)">כניסת חברי הלהקה →</a></p>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
